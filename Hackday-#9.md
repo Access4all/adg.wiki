@@ -2,7 +2,7 @@
 
 ## Participants
 
-- Silvia Winkelmann + Reto Inniger + Andreas Uebelbacher, Access4All
+- Sylvia Winkelmann + Reto Inniger + Andreas Uebelbacher, Access4All
 - Markus Graf, ZHAW, Accessibility Doctor
 - Annika de Maeyer, Schweizerischer Gehörlosenbund
 - Andreas Moesch + René Stalder, Nothing Interactive
@@ -13,7 +13,8 @@
 
 ## Which content is also important?
 
-- Sign language for important content
+- Sign language for important content + page on sign language and subtitles
+- Plain language / simple language
 - Not only for developer, also strategic, content, and design aspects
 
 ## Publishing Workflow
@@ -37,7 +38,15 @@
 - Pull Requests should be finished till next Hackday in January
 - Testing by Access4All by end of February
 - Release in March
+- Lea Marmet and Esther Brunner coordinate for communication of the new release
 
 ## Who organizes Hackday #10?
 
-- Donato Rotunno, Liip, in Berne
+- Donato Rotunno, Liip, in Berne, will setup a Doodle / Slack
+
+## Fundraising
+
+Sylvia Winkelmann needs information to address potential donor organisations:
+* core team: who is behind this initiative?
+* amount of work: on side of agencys and Access4All
+* impact: analytics, conference talks
