@@ -5,25 +5,35 @@
 - Sylvia Winkelmann + Reto Inniger + Andreas Uebelbacher, Access4All
 - Markus Graf, ZHAW, Accessibility Doctor
 - Annika de Maeyer, Schweizerischer Gehörlosenbund
-- Andreas Moesch + René Stalder, Nothing Interactive
+- Andreas Moesch + René Stalder, Nothing AG
 - Esther Brunner, Zeix
-- Lea Marmet, Kommunikatiuon
+- Lea Marmet, Communication, private
 - Donato Rotunno, Liip
-- Graciela Schütz + Christian + Manuel, Unic
+- Graciela Schütz + Christian + Manuel + Oriol, Unic
+- Jürgen Rudiger, Hinderling Volkart
+
+## Perspective from Schweizerischer Gehörlosenbund
+- For people who use sign language as their primary language the written text on a website can be more challenging. It’s not their native language even though they have no problem perceiving it. —> “Simple language” can be of value there
+- Sub titles in movies can definitely help but for important information a sign-language translation is valuable. Should be done by a native signer.
+– Creating sub titles for movies is actually quite easy. 
+- WCAG reserves level AAA for sign language translations. They are somewhat skeptical of that. Instead of using compliance labels it would be better to first focus on what is doable in a given project and then decide.
 
 ## Which content is also important?
 
-- Sign language for important content + page on sign language and subtitles
+- Sign language for important content + page on sign language
+- How to create sub titles for a movie with free tools
 - Plain language / simple language
 - Not only for developer, also strategic, content, and design aspects
+- Topics that Access for All mentions in their report should generally also be available in the Guide (example: “Sprunglinks” was something that came up in a report but can’t be found on the ADG currently)
 
-## Publishing Workflow
+## Publishing Workflow: How to involve Access for All
 
 - Flags to mark pages to be reviewed by Access4All: content / widget
 - Before a new release all new or changed content pages need to be reviewed by Access4All
 - Before a new release all new or changed widgets need to be retested by Access4All
 - Developer push Access4All, when new content / widgets are ready for review
 - We aim to release more often, about every 3 months
+- For now we plan which content we want to have in which release. Deadlines create pressure which can be productive in the current situation. After a couple releases when the “production” has stabilised a bit we might be able to switch to a more open model: where release dates are given and content is added to the release when it’s ready.
 
 ## Pull Requests
 
