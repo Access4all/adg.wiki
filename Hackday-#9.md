@@ -19,3 +19,25 @@
 ## Publishing Workflow
 
 - Flags to mark pages to be reviewed by Access4All: content / widget
+- 
+- Before a new release all new or changed content pages need to be reviewed by Access4All
+- Before a new release all new or changed widgets need to be retested by Access4All
+- Developer push Access4All, when new content / widgets are ready for review
+- We aim to release more often, about every 3 months
+
+## Pull Requests
+
+- [Mobile screen readers #172](https://github.com/Access4all/adg/pull/172): owner Reto Inniger
+- [Colours & contrast #152](https://github.com/Access4all/adg/pull/152): owner Andreas Moesch
+- [Add Single-page application optimisation to examples #173](https://github.com/Access4all/adg/pull/173): owner René Stalder
+- [HTML Boilerplate #174](https://github.com/Access4all/adg/pull/174): owner Markus Graf
+
+## Release Date for 1.1
+
+- Pull Requests should be finished till next Hackday in January
+- Testing by Access4All by end of February
+- Release in March
+
+## Who organizes Hackday #10?
+
+- Donato Rotunno, Liip, in Berne
