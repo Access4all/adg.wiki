@@ -20,7 +20,6 @@
 ## Publishing Workflow
 
 - Flags to mark pages to be reviewed by Access4All: content / widget
-- 
 - Before a new release all new or changed content pages need to be reviewed by Access4All
 - Before a new release all new or changed widgets need to be retested by Access4All
 - Developer push Access4All, when new content / widgets are ready for review
@@ -50,3 +49,81 @@ Sylvia Winkelmann needs information to address potential donor organisations:
 * core team: who is behind this initiative?
 * amount of work: on side of agencys and Access4All
 * impact: analytics, conference talks
+
+## Who has access to the Netlifly account?
+
+- Originally from Unic but it would be good to have this available in the project team
+- To Do Reto: Get ahold of the login credentials and start building a centralised place where the credentials for such important accounts are stored
+
+## Testing/Usability
+
+Nothing did testings with three developers, two more should be added. Presentation of preliminary findings and interesting points. No concrete solution proposals.
+- The guide assumes a certain base knowledge about accessibility. There is no concise introduction on this page that tells someone who has never heard of the concept about what accessibility actually is (something like on https://www.w3.org/WAI/fundamentals/accessibility-intro/#what)
+- People don’t automatically trust this source: Currently the credibility is mostly built on the names of the agencies and “Access for All” as a foundation. But someone who’s not familiar with the Swiss-German IT scene won’t know what these logos mean.
+- Is it a reference or is it a book? For practicality reasons the testing focused primarily on scenarios where people have to use the website to find information, using the ADG more like a reference. At the same time the guide wasn’t conceived as this kind of format; its ambition is to be a source where people can build up knowledge, something that they can read through, something that gives them the full picture.
+    - The question is whether that actually meets the needs of our audience (frontend developers at the moment).
+    - You can’t fully do both, they require different design decisions. Right now, the guide is not a particularly good reference for people with very specific information needs in a specific situation.
+        - Search is quite hidden.
+        - Information architecture is not very transparent: Naming of links in the Navigation can be cryptic, distribution of information in “Knowledge” or “Examples” can seem arbitrary. It’s often not obvious where to find information if you only browse.
+        - Rather verbose: content is hard to parse, a lot of prose
+    - Discussion
+        - Short-term fixes (aiming for a point release, incremental): 
+            - Allow for longer labels in the navigation so that they can be a bit more verbose, 
+            - Improve the start page: Add some links to important parts of the Guide: e.g. something about accessibility in general or something about the team behind it.
+        - Longer conceptual work (aiming for a redesign, a major release)
+            - Sharpen the picture of who this guide is for and how they would use it. Define goals
+            - Liip and Unic could take a look at the content structure. They have specialised people in-house who do this all day
+            - Offer a more task/scenario-based entry to the content: e.g. “How to create an accessible auto complete”, “How to…”
+            - Split more consistently between example code (specific problem) and background knowhow (the full picture). Like this we might also address particular needs more effectively.
+- Background effect when scrolling down keeps being controversial: We only tested with three people but even there one person said that she disliked it (aesthetically and also usability-wise irritating).
+    - Discussion: Why is it there? What value does it add? Is it worth it?
+- Misalignment between links in navigation and page titles: It wasn’t obvious for the testers that the links in the navigation and the prev/next links at the end of a page would like to the same pages. Same for the teaser tiles on a section overview page. 
+- The linear page content order is accessible and robust but not very convenient for deeper analysis: E.g. on the Bad examples page for headings there is a code example, then a bunch of screen shots and further down a list of issues. They all reference each other but can’t really be read and seen in union. It requires a lot of scrolling. 
+    - At the same time it’s important to keep in mind that the guide should also comply with accessibility standards, it has to be accessible itself. So, creating complex non-linear interactive architectures might be a challenge.
+
+## Open issues for release 1.1 (besides pull requests that were discussed earlier)
+
+### [iOS bug](https://github.com/Access4all/adg/issues/97)
+- On VoiceOver on iOS the site is not behaving very well
+- Assigned to Jürgen
+
+### [Content Structured bookmarklet](https://github.com/Access4all/adg/issues/169)
+- Bookmarklet is implemented as a link in Markdown but it doesn’t compile as a link
+- It’s a build issue.
+- Easy solution: Link to another page outside of ADG.
+- Can the interpreter handle raw HTML? We could just write an <a> tag instead of Markdown
+- Assigned to Renato
+
+### [404 page](https://github.com/Access4all/adg/issues/175)
+- Assigned to Jürgen
+
+### [Analytics](https://github.com/Access4all/adg/issues/158)
+- To Do: Figure out what we have in the Netlify access logs, whether there are access logs at all
+- If we need more information we can install Matomo. 
+    - Nothing could provide this service, hosted in Switzerland.
+    - Would require changes on the Serve Setup.
+- Reto checks the Netlify information
+
+### [Add date to entries](https://github.com/Access4all/adg/issues/159)
+- When was a page last updated? We already have the information in Github but we want to make it transparent: Articles without a date, especially in a technical domain, can be untrustworthy or at least put in question. 
+- Decision: For a start just add a date
+- Is it always necessary? Could people disregard valid information because of the date? —> Let them decide.
+- Assigned to René
+
+### [Search display](https://github.com/Access4all/adg/issues/129)
+- Search is not fully accessible for the interaction. Might need another issue.
+- Assigned to Donato
+
+### [Responsive examples](https://github.com/Access4all/adg/issues/145)
+- See comment in the ticket: https://github.com/Access4all/adg/issues/145#issuecomment-442825462
+- Assigned to Oriol
+
+### [Provide screen reader shortcut cheatsheet](https://github.com/Access4all/adg/issues/177)
+- Assigned to Graziella
+
+## Reminder: Git publishing/review flow
+- Everything that is new or improved goes into the release branch for 1.1 (doesn’t make sense to do this even for minor typo fixes or urgent usability fixes. No clear policy there)
+- All pull requests will be done against the release branch, not master.
+- Work in progress tasks will have a “[WIP]” in the name
+- When it’s ready for review the “[WIP]” will be removed and it will be assigned to a reviewer
+- After that internal review it will go to Access for All for a final review
