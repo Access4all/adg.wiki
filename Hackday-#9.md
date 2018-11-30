@@ -38,25 +38,25 @@
 ## Pull Requests
 
 ### [Mobile screen readers #172](https://github.com/Access4all/adg/pull/172): owner Reto Inniger
-* Being evaluated currently at Access4All
-* Fragmentation of Android is a challenge. E.g. there is not even a consistent way to just launch TalkBack. 
-* **Decision:** We have to focus. Either consult market data to see which distributions of Android are the most common and then document those, or focus in vanilla Android exclusively. In any case this will need a clear disclamer.
+- Being evaluated currently at Access4All
+- Fragmentation of Android is a challenge. E.g. there is not even a consistent way to just launch TalkBack. 
+- **Decision:** We have to focus. Either consult market data to see which distributions of Android are the most common and then document those, or focus in vanilla Android exclusively. In any case this will need a clear disclamer.
 
 ### [Colours & contrast #152](https://github.com/Access4all/adg/pull/152): owner Andreas Moesch
-* Josh is the author but not in the project anymore, which leaves Andreas M as reviewer in a special position.
-* **Decision:** Andreas M takes ownership of the content, applies his review and submits it to Access4All
+- Josh is the author but not in the project anymore, which leaves Andreas M as reviewer in a special position.
+- **Decision:** Andreas M takes ownership of the content, applies his review and submits it to Access4All
 
 ### [Add Single-page application optimisation to examples #173](https://github.com/Access4all/adg/pull/173): owner René Stalder
-* There was a discussion about whether or not this should be added to the Guide. There were doubts about relying too heavily on external resources. They have to be checked, can fall out of date or vanish. 
-* It’s possible to include a link checker in the build process or to simply rely on the community to report broken links. This is also part of being open-source.
-* **Decision:** 
-  * René continues to work on this and submits a first version to Access4All for review
-  * Section should be moved to knowledge
-  * Access4All will evaluate this topic from their perspective during their review.
+- There was a discussion about whether or not this should be added to the Guide. There were doubts about relying too heavily on external resources. They have to be checked, can fall out of date or vanish. 
+- It’s possible to include a link checker in the build process or to simply rely on the community to report broken links. This is also part of being open-source.
+- **Decision:** 
+  - René continues to work on this and submits a first version to Access4All for review
+  - Section should be moved to knowledge
+  - Access4All will evaluate this topic from their perspective during their review.
 
 ### [HTML Boilerplate #174](https://github.com/Access4all/adg/pull/174): owner Markus Graf
-* Has been iterated after the last hackday.
-* Soon to be submitted to Access4All for review.
+- Has been iterated after the last hackday.
+- Soon to be submitted to Access4All for review.
 
 ## Release Date for 1.1
 
