@@ -1,4 +1,31 @@
-29.11.2018
+29.11.2018, at the office of “Access for All” in Zurich
+
+## Table of Contents
+
+- [Participants](#participants)
+- [Perspective from Schweizerischer Gehörlosenbund](#perspective-from-schweizerischer-geh-rlosenbund)
+- [Which content is also important?](#which-content-is-also-important-)
+- [Publishing Workflow: How to involve Access for All](#publishing-workflow--how-to-involve-access-for-all)
+- [Pull Requests](#pull-requests)
+  * [Mobile screen readers #172): owner Reto Inniger](#-mobile-screen-readers--172--https---githubcom-access4all-adg-pull-172---owner-reto-inniger)
+  * [Colours & contrast #152): owner Andreas Moesch](#-colours---contrast--152--https---githubcom-access4all-adg-pull-152---owner-andreas-moesch)
+  * [Add Single-page application optimisation to examples #173): owner René Stalder](#-add-single-page-application-optimisation-to-examples--173--https---githubcom-access4all-adg-pull-173---owner-ren--stalder)
+  * [HTML Boilerplate #174](#-html-boilerplate--174--https---githubcom-access4all-adg-pull-174---owner-markus-graf)
+- [Release Date for 1.1](#release-date-for-11)
+- [Who organizes Hackday #10?](#who-organizes-hackday--10-)
+- [Fundraising](#fundraising)
+- [Who has access to the Netlifly account?](#who-has-access-to-the-netlifly-account-)
+- [Testing/Usability](#testing-usability)
+- [Open issues for release 1.1 (besides pull requests that were discussed earlier)](#open-issues-for-release-11--besides-pull-requests-that-were-discussed-earlier-)
+  * [iOS bug](#-ios-bug--https---githubcom-access4all-adg-issues-97-)
+  * [Content Structured bookmarklet](#-content-structured-bookmarklet--https---githubcom-access4all-adg-issues-169-)
+  * [404 page](#-404-page--https---githubcom-access4all-adg-issues-175-)
+  * [Analytics](#-analytics--https---githubcom-access4all-adg-issues-158-)
+  * [Add date to entries](#-add-date-to-entries--https---githubcom-access4all-adg-issues-159-)
+  * [Search display](#-search-display--https---githubcom-access4all-adg-issues-129-)
+  * [Responsive examples](#-responsive-examples--https---githubcom-access4all-adg-issues-145-)
+  * [Provide screen reader shortcut cheatsheet](#-provide-screen-reader-shortcut-cheatsheet--https---githubcom-access4all-adg-issues-177-)
+- [Reminder: Git publishing/review flow](#reminder--git-publishing-review-flow)
 
 ## Participants
 
