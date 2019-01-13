@@ -1,7 +1,7 @@
 # Accessibility Developer Guide Wiki
 
 ## Inputs
-* [Swiss Deaf Federation (Schweizerischer Gehörlosenbund SGB FSS)]()
+* [Swiss Deaf Federation (Schweizerischer Gehörlosenbund SGB FSS)](https://github.com/Access4all/adg/wiki/Input-Swiss-Deaf-Federation-\(Schweizerischer-Geh%C3%B6rlosenbund-SGB-FSS\))
 
 ## Meeting notes
 * [Hackday 7](./Hackday-%237), August 16, 2018
