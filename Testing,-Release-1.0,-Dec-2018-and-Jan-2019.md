@@ -23,9 +23,6 @@ Two of the participants were born and also lived in Germany, two were German and
 * Beyond logos and laws another big factor for **building trust is the professional community:** If you see/hear/read someone who you respect mention the ADG this is worth a lot. Can be through Social Media, Talks, Workshops, internal code reviews, open source contributions, etc.
 * In Switzerland there is also the special case that **A4a creates reports when they test a tool. Those reports can and should link to the ADG** to provide more in-depth information.
 
-#### How can I verify? Accessibility is not a spec, not a checklist. How can I verify that my code/design is accessible?
-**—> Add information about testing/verifying accessibility.** 
-
 #### General
 **—> Strengthen the places for “meta information”**
 * Rename/reframe the “Introduction” section. A lot of the information is there but under “Introduction” people might not expect it. Make it more inviting for people who want to know more about the Guide itself.
