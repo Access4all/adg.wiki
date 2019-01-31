@@ -9,4 +9,4 @@
 * [Hackday 9](./Hackday-%239), November 29, 2018
 
 ## Testings
-* [Testing of release 1.0 in Dec 2018 and Jan 2019]()
+* [Testing of release 1.0 in Dec 2018 and Jan 2019](https://github.com/Access4all/adg/wiki/Testing,-Release-1.0,-Dec-2018-and-Jan-2019)
