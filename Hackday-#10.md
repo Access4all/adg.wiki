@@ -1,20 +1,21 @@
-31.01.2019, at the Liip office in Fribourg
+31.01.2019, at the Liip office in Fribourg
 
 ## Table of Contents
 
 - [Participants](#participants)
 - [Communication and fundraising](#communication-and-fundraising)
-  * [Relationship to access-for-all.ch](#relationship-to-access-for-allch)
-  * [Sponsoring](#sponsoring)
-  * [Highlighting contributors](#highlighting-contributors)
-  * [Language](#language)
+  - [Relationship to access-for-all.ch](#relationship-to-access-for-allch)
+  - [Sponsoring](#sponsoring)
+  - [Highlighting contributors](#highlighting-contributors)
+  - [Communication channels](#communication-channels)
+  - [Language](#language)
 - [Update Anika, SGB-FSS](#update-anika--sgb-fss)
 - [Reto leaving](#reto-leaving)
 - [Rights management and contribution](#rights-management-and-contribution)
 - [Roadmap and release planning](#roadmap-and-release-planning)
 - [NEXT STEPS](#next-steps)
-  * [Discussion topics](#discussion-topics)
-  * [Actions](#actions)
+  - [Discussion topics](#discussion-topics)
+  - [Actions](#actions)
 
 ## Participants
 - Sylvia Winkelmann + Reto Inniger, Access4All
@@ -49,8 +50,8 @@
 
 ### Communication channels
 - For interested people who e.g. approach one of us after a talk and want to get involved or just in touch. Do we give them access to Slack? add as contributor to Github? 
-    - Generally we can hand out Slack access very freely
-    - Becoming a developer on the Github repo if people are interested in contributing code/content.
+  - Generally we can hand out Slack access very freely
+  - Becoming a developer on the Github repo if people are interested in contributing code/content.
 
 ### Language
 * There was an interest to include the ADG in “Submissions-Ausschreibungen” for gov/admin projects but in Switzerland this didn’t work because the Guide is not written in a national language. Making it multi-lingual would require sponsoring.
@@ -77,8 +78,8 @@
 - Idea: We could make more releases, also smaller ones for bug fixes but at the same time make sure that at least once a quarter there are major additions.
 - Idea: We could have continuous releases/deployments and just report quarterly.
 - We probably do need some planning. 
-    - A4A needs to test. For them it’s easier to have a release date so that they can plan their resources
-    - Deadlines can be helpful for motivation
+  - A4A needs to test. For them it’s easier to have a release date so that they can plan their resources
+  - Deadlines can be helpful for motivation
 Reviews should happen early enough so that we can react to all the corrections. It’s a double-review schedule
 
 ## NEXT STEPS
@@ -94,14 +95,14 @@ Reviews should happen early enough so that we can react to all the corrections. 
 
 ### Actions
 - Reto
-    - Publish current github project permissions on the project wiki
-    - https://github.com/Access4all/adg/blob/releases/1.1/CONTRIBUTING.md
+  - Publish current github project permissions on the project wiki
+  - https://github.com/Access4all/adg/blob/releases/1.1/CONTRIBUTING.md
 - Donato
-    - Organise meeting for knowledge transfer + Github intro with Reto, Andreas, Sylvia and Annika
-    - Move events spreadsheet to public access
-    - Add reference to slack and how to get access on the github project (possibly on the Contribute.md)
-    - Sync with Ingvi about https://github.com/Access4all/adg/issues/199
+  - Organise meeting for knowledge transfer + Github intro with Reto, Andreas, Sylvia and Annika
+  - Move events spreadsheet to public access
+  - Add reference to slack and how to get access on the github project (possibly on the Contribute.md)
+  - Sync with Ingvi about https://github.com/Access4all/adg/issues/199
 - Annika
-    - Once done with the research, she will publish a dedicated section about how to properly handle video's subtitles
+  - Once done with the research, she will publish a dedicated section about how to properly handle video's subtitles
 - Rene
-    - investigate possible ways to display contributors on the ADG pages (https://github.com/Access4all/adg/issues/194)
+  - investigate possible ways to display contributors on the ADG pages (https://github.com/Access4all/adg/issues/194)
