@@ -3,7 +3,7 @@
 Between December 2018 and January 2019 we tested Release 1.0 with five people. All the participants work as professional developers, most of them routinely writing frontend code (except for one who is an Android developer). 
 Two of the participants were born and also lived in Germany, two were German and another one lives in Switzerland now but originally comes from the US.
 
-For more information, contact @AndreasMoesch.
+For more information, contact [Andreas Moesch](https://github.com/AndreasMoesch).
 
 ## Feedback
 
