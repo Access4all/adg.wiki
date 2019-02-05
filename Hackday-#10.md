@@ -99,7 +99,7 @@ Reviews should happen early enough so that we can react to all the corrections. 
   - https://github.com/Access4all/adg/blob/releases/1.1/CONTRIBUTING.md
 - Donato
   - Organise meeting for knowledge transfer + Github intro with Reto, Andreas, Sylvia and Annika
-  - Move events spreadsheet to public access
+  - Move events spreadsheet to public access. Done, see [Public events](https://github.com/Access4all/adg/wiki#public-events)
   - Add reference to slack and how to get access on the github project (possibly on the Contribute.md)
   - Sync with Ingvi about https://github.com/Access4all/adg/issues/199
 - Annika
