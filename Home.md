@@ -11,3 +11,10 @@
 
 ## Testings
 * [Testing of release 1.0 in Dec 2018 and Jan 2019](https://github.com/Access4all/adg/wiki/Testing,-Release-1.0,-Dec-2018-and-Jan-2019)
+
+## Public events
+This is a list of public events where we talk about the ADG. Feel free to join.
+
+| Date | Event | Speaker | Slides/recordings |
+| --- | --- |--- |--- |
+|  |  |  |  |
