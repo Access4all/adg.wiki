@@ -9,7 +9,7 @@
   - [Actions](#actions)
 
 ## Participants
-- Sylvia Winkelmann + Andreas Überbacher, Access4All
+- Sylvia Winkelmann + Andreas Uebelbacher, Access4All
 - Lina Witzel + Andre, AdNovum
 - Andreas Moesch + René Stalder, Nothing AG
 - Donato Rotunno, Liip
@@ -30,11 +30,11 @@ RELEASE 1.1
 ## NEXT STEPS
 
 ### Discussion topics
-Andreas Überbacher: How should we indicate content for WCAG 2.0 or WCAG 2.1?
+Andreas Uebelbacher: How should we indicate content for WCAG 2.0 or WCAG 2.1?
 
 ### Actions
 - Reto
-  - Publish current github project permissions on the project wiki
+  - Publish current Github project permissions on the project wiki
   - https://github.com/Access4all/adg/blob/releases/1.1/CONTRIBUTING.md
 - Donato(https://github.com/Access4all/adg/wiki#public-events)
   - Add reference to slack and how to get access on the github project (possibly on the Contribute.md)
