@@ -18,6 +18,7 @@
 - Annika de Maeyer, Schweizerischer Gehörlosenbund
 - Anton Bolfing, e-accessibility.ch
 - Markus Stolze, HSR Hochschule für Technik Rapperswil
+- Reto Inniger
 
 
 ## Communication
@@ -25,7 +26,8 @@ Sylvia: Access for All focus more and more on Online Shopping. Would be nice if 
 
 
 ## Roadmap and release planning
-RELEASE 1.1
+### RELEASE 1.1
+* 
 
 ## NEXT STEPS
 
