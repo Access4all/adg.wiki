@@ -30,7 +30,7 @@ Sylvia: Access for All focus more and more on Online Shopping. Would be nice if 
 ## NEXT STEPS
 
 ### Discussion topics
-Andreas Ueberbacher: How should we indicate content for WCAG 1.0 or WCAG 2.0?
+Andreas Ueberbacher: How should we indicate content for WCAG 2.0 or WCAG 2.1?
 
 ### Actions
 - Reto
