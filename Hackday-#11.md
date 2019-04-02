@@ -9,7 +9,7 @@
   - [Actions](#actions)
 
 ## Participants
-- Sylvia Winkelmann + Andreas Ueberbacher, Access4All
+- Sylvia Winkelmann + Andreas Überbacher, Access4All
 - Lina Witzel + Andre, AdNovum
 - Andreas Moesch + René Stalder, Nothing AG
 - Donato Rotunno, Liip
