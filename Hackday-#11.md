@@ -9,7 +9,7 @@
   - [Actions](#actions)
 
 ## Participants
-- Sylvia Winkelmann, Access4All
+- Sylvia Winkelmann + Andreas Ueberbacher, Access4All
 - Lina Witzel + Andre, AdNovum
 - Andreas Moesch + René Stalder, Nothing AG
 - Donato Rotunno, Liip
@@ -30,6 +30,7 @@ Sylvia: Access for All focus more and more on Online Shopping. Would be nice if 
 ## NEXT STEPS
 
 ### Discussion topics
+Andreas Ueberbacher: WCAG 1
 
 ### Actions
 - Reto
