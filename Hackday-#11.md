@@ -8,6 +8,22 @@
   - [Discussion topics](#discussion-topics)
   - [Actions](#actions)
 
+## Participants
+- Sylvia Winkelmann, Access4All
+- Lina Witzel + Andre, AdNovum
+- Andreas Moesch + René Stalder, Nothing AG
+- Donato Rotunno, Liip
+- Jürgen Rudiger, Hinderling Volkart
+- Esther Brunner + Fabio Iaderosa, Zeix
+- Annika de Maeyer, Schweizerischer Gehörlosenbund
+- Anton Bolfing, e-accessibility.ch
+- Markus Stolze, HSR Hochschule für Technik Rapperswil
+
+
+## Communication
+Sylvia: Access for All focus more and more on Online Shopping. Would be nice if we can focus more on that topic.
+
+
 ## Roadmap and release planning
 
 
@@ -16,3 +32,13 @@
 ### Discussion topics
 
 ### Actions
+- Reto
+  - Publish current github project permissions on the project wiki
+  - https://github.com/Access4all/adg/blob/releases/1.1/CONTRIBUTING.md
+- Donato(https://github.com/Access4all/adg/wiki#public-events)
+  - Add reference to slack and how to get access on the github project (possibly on the Contribute.md)
+  - Sync with Ingvi about https://github.com/Access4all/adg/issues/199
+- Annika
+  - Once done with the research, she will publish a dedicated section about how to properly handle video's subtitles
+- Rene
+  - investigate possible ways to display contributors on the ADG pages (https://github.com/Access4all/adg/issues/194)
