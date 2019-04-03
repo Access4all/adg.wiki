@@ -27,7 +27,11 @@ Sylvia: Access for All focus more and more on Online Shopping. Would be nice if 
 
 ## Roadmap and release planning
 ### RELEASE 1.1
-* 
+* New page on HTML boilerplate
+* Improved the representation of the view on ARIA by the ADG Initiative (content changes)
+* Corrections/improvements of English text quality in Introduction and Setup and on other pages
+* Display date added on each page (to inform about date of last edit)
+* 404 error page added
 
 ## NEXT STEPS
 
