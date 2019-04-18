@@ -16,6 +16,6 @@
 ## Public events
 These are the public events where we talk about the ADG. Feel free to join.
 
-| Date | Event | Speaker | Slides/recordings |
-| --- | --- |--- |--- |
-|  |  |  |  |
+| Date | Event | Location | Speaker | Slides/recordings |
+| --- | --- |--- |--- |--- |
+| 23.05.2019 | [Barrierefreies E-Government](https://www.egovernment.ch/de/aktuelles/anbieter-fachforum/barrierefrei/) | Bern | Access for All foundation | |
