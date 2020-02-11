@@ -54,5 +54,20 @@ Single character key shortcuts must be configurable to remap them or to be turne
 For complex gestures provide simple alternates to interact with content, most relevant for mobile apps.
 Evaluation by manual inspection.
 
+### Pointer Cancellation (A)
+Pressing on a target (down-event) must be cancellable or reversible (don't tigger actions on down-event).
+Evaluation attach script to a key down event.
+
+### Label in Name (A)
+Visible labels must match or are include accessible name of labels (use <label> elements, don't use aria-label or aria-labelledby, alternative texts of symbols, visually hidden parts of text). Speech input users navigate by speaking the visible labels. Bad examples are labelling a button with "Find in this site", and the text of the button is "Go" (for a search-button), for more bad examples see [Bad ARIA Practices](https://www.accessibility-developer-guide.com/knowledge/aria/bad-practices/)
+Evaluation today, manually inspection through all the labels or with help this tool [ANDI Accessible Name and Description Inspector accessibility testing tool](https://www.ssa.gov/accessibility/andi/help/howtouse.html).
+
+### Motion Actuation (A)
+Motion activated can also be operated by more conventional user interface components.
+
+### Role alert
+Using ARIA role=alert or Live Regions to identify errors. For best practices see:
+[Noticing Screen Readers Using Alert Role](https://www.accessibility-developer-guide.com/examples/sensible-aria-usage/alert/)
+
 
 
