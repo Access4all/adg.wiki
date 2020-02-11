@@ -69,5 +69,11 @@ Motion activated can also be operated by more conventional user interface compon
 Using ARIA role=alert or Live Regions to identify errors. For best practices see:
 [Noticing Screen Readers Using Alert Role](https://www.accessibility-developer-guide.com/examples/sensible-aria-usage/alert/)
 
+## Strategy A4All for the ADG
+* Adding more content what the WCAG 2.1 is. Together with the Swiss Administration A4All produced in the past the accessibility checklist found here [Accessibility Checklist](https://www.accessibility-checklist.ch). Now is the idea to add a new part WCAG 2.1 to the ADG (so that maybe it can be referenced by other official sites).
+* Adding new videos like this examples [Good example case: Headings outline of myswitzerland.com](https://www.youtube.com/watch?v=e-QK8Puc5bg), [Bad example case: Headings outline of airbnb.com](https://www.youtube.com/watch?v=PBBjKILSNj4)
+
+
+
 
 
