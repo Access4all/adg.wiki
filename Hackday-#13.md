@@ -1,3 +1,9 @@
-# Hackday #13, February 11
-
-@Liip, Fribourg
+Participants:
+* Josh Muheim (Access4All)
+* Esther Brunner (Zeix), 
+* Donato Rotunno (Liip)
+* Thomas Jaggi (früher Unic),
+* Jürgen Rudigier (Hinderling Volkart)
+* Luc 
+* Graciela
+* 
