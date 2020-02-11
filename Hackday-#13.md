@@ -73,6 +73,13 @@ Using ARIA role=alert or Live Regions to identify errors. For best practices see
 * Adding more content what the WCAG 2.1 is. Together with the Swiss Administration A4All produced in the past the accessibility checklist found here [Accessibility Checklist](https://www.accessibility-checklist.ch). Now is the idea to add a new part WCAG 2.1 to the ADG (so that maybe it can be referenced by other official sites). See issue here [New part "WCAG 2.1"](https://github.com/Access4all/adg/issues/261)
 * Adding new videos like this examples [Good example case: Headings outline of myswitzerland.com](https://www.youtube.com/watch?v=e-QK8Puc5bg), [Bad example case: Headings outline of airbnb.com](https://www.youtube.com/watch?v=PBBjKILSNj4)
 
+## Nexts ADG Hackday 
+* 7.4.2020 @Zeix, Badenerstrasse 65, 8004 Zürich. Topic "Mobile"
+* 16.6.2020 @Unic, Belpstrasse 48, 3007 Bern. Topic "ADG Strategy" (Target Groups, Vision)
+
+
+
+
 
 
 
