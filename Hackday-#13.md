@@ -37,7 +37,7 @@ Contrasts of non-text-context must be 3:1 e.g. (field-input frame-lines, frame-l
 Objects don't necessarily need a border,, as long as the are perceivable as intended (e.g. buttons is perceived as a button).
 Hover states doesn't need to have any additional contras requirements.
 
-### Text dimensions (AA)
+### Text Dimensions (AA)
 Text dimensions need to be adaptable to at least without clipping or horizontal scrolling, no overlapping texts (exceptions e.g. video subtitles, pdf's) 
 
 ### Content on Hover or Focus (AA)
@@ -45,6 +45,8 @@ Content that appears as the result of a hover or keyboard needs to be controllab
 (not overlapping with other contents, no clipping, and dismissible)
 Evaluation by manual inspection.
 
+### Character Key Shortcuts (A)
+Single character key shortcuts must be configurable to remark them or to be turned off.
 
 
 
