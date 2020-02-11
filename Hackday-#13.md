@@ -22,8 +22,13 @@ Josh presents the new WCAG 2.1, retrospect of the 1.0. WCAG 2.0 is still current
 
 Josh presents a visual map of the new WCAG 2.1 by Intopia, [WACAG 2.1 Visual Map by Intopia](https://intopia.digital/articles/intopia-launches-wcag-2-1-map/)
 
-* Orientation
+* Orientation (AA)
 Content needs to adapt to the content (landscape or portrait).
 A4All evaluates this with the browser developer tools to simulate mobile devices.
+* Identify Input Purpose (AA)
+Form fields need proper autocomplete attribute, there are 53 input purposes as possible values found here [WCAG 2.1 Input Purposes](https://www.w3.org/TR/WCAG21/#input-purposes)
+A4All evaluates this by inspecting with e.g. manual code inspection, Chrome auto-fill (or similar), Web developer toolbar (displaying form details), or automatically by script (new idea).
+* Reflow (AA)
+Content must adapt to the viewport (reflow), no need to scroll in two dimensions and content isn't overlapped. Exceptions are images, maps, diagrams video, games and data tables.
 
 
