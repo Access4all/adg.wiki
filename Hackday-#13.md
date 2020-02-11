@@ -62,7 +62,7 @@ Evaluation attach script to a key down event.
 Visible labels must match or are include accessible name of labels (use <label> elements, don't use aria-label or aria-labelledby, alternative texts of symbols, visually hidden parts of text). Speech input users navigate by speaking the visible labels. Bad examples are labelling a button with "Find in this site", and the text of the button is "Go" (for a search-button), for more bad examples see [Bad ARIA Practices](https://www.accessibility-developer-guide.com/knowledge/aria/bad-practices/)
 Evaluation today, manually inspection through all the labels or with help this tool [ANDI Accessible Name and Description Inspector accessibility testing tool](https://www.ssa.gov/accessibility/andi/help/howtouse.html).
 
-### Motion Actuation (A)
+### Motion Activation (A)
 Motion activated can also be operated by more conventional user interface components.
 
 ### Role alert
