@@ -22,6 +22,7 @@ Josh presents the new WCAG 2.1, retrospect of the 1.0. WCAG 2.0 is still current
 
 Josh presents a visual map of the new WCAG 2.1 by Intopia, [WACAG 2.1 Visual Map by Intopia](https://intopia.digital/articles/intopia-launches-wcag-2-1-map/)
 
+
 ### Orientation (AA)
 Content needs to adapt to the content (landscape or portrait).
 A4All evaluates this with the browser developer tools to simulate mobile devices.
@@ -35,6 +36,15 @@ A4All evaluates this with the browser developer tools to simulate mobile devices
 Contrasts of non-text-context must be 3:1 e.g. (field-input frame-lines, frame-lines, graphical objects, icons)
 Objects don't necessarily need a border,, as long as the are perceivable as intended (e.g. buttons is perceived as a button).
 Hover states doesn't need to have any additional contras requirements.
+
+### Text dimensions (AA)
+Text dimensions need to be adaptable to at least without clipping or horizontal scrolling, no overlapping texts (exceptions e.g. video subtitles, pdf's) 
+
+### Content on Hover or Focus (AA)
+Content that appears as the result of a hover or keyboard needs to be controllable by the user.
+(not overlapping with other contents, no clipping, and dismissible)
+Evaluation by manual inspection.
+
 
 
 
