@@ -15,6 +15,8 @@ New pull request on mobile screen readers: https://github.com/Access4all/adg/pul
 ## Wrap up
 The participants present the changes they did.
 
+@All: Please update issue status and whether there are open tasks in existing pull requests.
+
 Manu Heim introduces herself. She will take over and be our primary contact at Access4All.
 
 ## Next ADG Hackdays
