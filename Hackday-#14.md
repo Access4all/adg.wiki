@@ -17,7 +17,9 @@ The participants present the changes they did.
 
 @All: Please update issue status and whether there are open tasks in existing pull requests.
 
-Manu Heim introduces herself. She will take over and be our primary contact at Access4All.
+Manu Heim introduces herself. She will take over the organisational tasks from Josh and be our primary contact at Access4All.
+
+For future hackdays we wanna offer the possibility to join remotely, even when Corona doesn't force social distance on us. The collaboration in this remote hackday was seen positively by the participants.
 
 ## Next ADG Hackdays
 * 16.6.2020 Hackday #15, @Unic, Belpstrasse 48, 3007 Bern. Topic "ADG Strategy" (Target Groups, Vision)
