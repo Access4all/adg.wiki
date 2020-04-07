@@ -7,7 +7,7 @@
 * Léa Marmet (BKW)
 
 ## Introduction: Mobile Screen Readers
-Josh gives a presentation on mobile screen readers.
+Josh gives an introductory workshop on how to use VoiceOver on iOS.
 
 
 ## Next ADG Hackdays
