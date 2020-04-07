@@ -9,7 +9,7 @@
 ## Introduction: Mobile Screen Readers
 Josh gives an introductory workshop on how to use VoiceOver on iOS.
 
-
+New pull request on mobile screen readers: https://github.com/Access4all/adg/pull/274
 
 
 ## Next ADG Hackdays
