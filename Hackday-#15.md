@@ -5,10 +5,10 @@ Everybody presents themselves: Graciela (Unic), Donato (Liip), Joshua (Freelance
 # New Release
 * Josh presents the new parts of the ADG. The new release has been online for two weeks now. There are parts about mobile screen readers in the Setup section plus in the Knowledge section. Parts have been re-written where they are relevant for both desktop and mobile screen readers. Minor changes, some parts have been moved. Everything is as simple as possible.
 
-#Importance of analytic data
+# Importance of analytic data
 We want to find out what our strategy for the ADG is. Graciela has talked to Thomas Jaggi (who has been working at Unic and does so as a freelancer now) about website statistics. ADG is hosted at Netlify. There is basically no analytics data about the ADG and we would need that. Some work has been done but right now we do not have any data. At Netlify we would have to pay for analytics which is why we have not integrated that part. As far as we have understood, there is data at Netlify but we cannot access it. Graciela would re-check this with Thomas. Donato says, Matomo should be ready to use. Plus: In Github, there is another open task, where we wanted to collect data on a voluntary basis (survey popup).
  
-#Refresher MindMap Strategy
+# Refresher MindMap Strategy
 Joshua explains, where it all started: In each and every project that A4A did, the client's developers understood that they had to do something for more accessibility, but they did not really know how to do it. So A4A had all the necessary knowledge and was able to help with 1:1 workshops or coaching sessions. So the original idea about the ADG was to put all that knowledge into a knowlege base (which is the ADG).
 * In the last years further ressources and knowlegde bases have appeared. Some are behind a pay wall. We would need a better overview of what the other ressources do (and what they don't). We would need to find out more about the possible unique aspects about ADG.
 ## Future:
@@ -26,12 +26,12 @@ Joshua explains, where it all started: In each and every project that A4A did, t
 # Strategy Orientation - Discussion (Auslegeordnung)
 ## Challenges of the ADG:
 * We do not have any data about its usage.
-### How ist he ADG in our agencies being used?
+## How ist he ADG in our agencies being used?
 * At Unic: A couple colleagues use it and really like it a lot. But many say they do not find enough examples there, so the don't.
 * Sulekha says she finds the ADG useful but there are some things that could be optimised.
 ## What could/is the unique selling proposition of the ADG?
 * It is the only guide we know about that is intended for beginners and where you then can go on and on. Allows you to begin from zero.
-#  What is special about the ADG in comparison with other sources?
+##  What is special about the ADG in comparison with other sources?
 * We put all our thoughts in the Mural Strategy blueprint which will be added to these notes.
 
 25.8.2020 Hackday #16, @Hinderling-Volkart, Badenerstrasse 415, 8003 Zürich. Topic not yet set.
