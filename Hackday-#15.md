@@ -35,5 +35,5 @@ Joshua explains, where it all started: In each and every project that A4A did, t
 * We put all our thoughts in the Mural Strategy blueprint which will be added to these notes.
 [Strategy Blueprint Results PDF](Hackday15StrategyBlueprint.pdf)
 
-#Next Hackday
+# Next Hackday
 25.8.2020 Hackday #16, @Hinderling-Volkart, Badenerstrasse 415, 8003 Zürich. Topic not yet set.
