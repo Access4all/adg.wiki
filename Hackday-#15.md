@@ -33,7 +33,7 @@ Joshua explains, where it all started: In each and every project that A4A did, t
 * It is the only guide we know about that is intended for beginners and where you then can go on and on. Allows you to begin from zero.
 ##  What is special about the ADG in comparison with other sources?
 * We put all our thoughts in the Mural Strategy blueprint which will be added to these notes.
-[Strategy Blueprint Results PDF](files/Hackday15StrategyBlueprint.pdf)
+[Strategy Blueprint Results PDF](/Hackday15StrategyBlueprint.pdf)
 
 #Next Hackday
 25.8.2020 Hackday #16, @Hinderling-Volkart, Badenerstrasse 415, 8003 Zürich. Topic not yet set.
