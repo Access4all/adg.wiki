@@ -34,4 +34,5 @@ Joshua explains, where it all started: In each and every project that A4A did, t
 ##  What is special about the ADG in comparison with other sources?
 * We put all our thoughts in the Mural Strategy blueprint which will be added to these notes.
 
+#Next Hackday
 25.8.2020 Hackday #16, @Hinderling-Volkart, Badenerstrasse 415, 8003 Zürich. Topic not yet set.
