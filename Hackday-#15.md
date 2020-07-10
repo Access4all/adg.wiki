@@ -32,7 +32,7 @@ Joshua explains, where it all started: In each and every project that A4A did, t
 ## What could/is the unique selling proposition of the ADG?
 * It is the only guide we know about that is intended for beginners and where you then can go on and on. Allows you to begin from zero.
 ##  What is special about the ADG in comparison with other sources?
-* We put all our thoughts in the Mural Strategy blueprint is in this link: 
+* We put all our thoughts in the Mural Strategy blueprint in this PDF: 
 [Strategy Blueprint Results PDF](Hackday15StrategyBlueprint.pdf)
 
 # Next Hackday
