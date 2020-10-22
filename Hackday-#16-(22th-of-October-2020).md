@@ -150,3 +150,7 @@ More details:
 ## Open issues
 
 Let's leave the open issues untouched (as long as they don’t bother), first see what happens with the project.
+
+## Next hackday
+
+A date for the next hackday will be set using a Doodle (Manu will provide it).
