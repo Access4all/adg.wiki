@@ -130,13 +130,13 @@ In general, the used search terms are not very conclusive.
 
 ## Groups
 
-- Mark form items as required Asterisk
+- [Indicating form controls as required using asterisks (*)](https://www.accessibility-developer-guide.com/examples/forms/required/)
     - Josh
     - Jürgen
-- Controlling / browsing using keyboard
+- [Controlling a computer with a keyboard only](https://www.accessibility-developer-guide.com/knowledge/keyboard-only/controlling-a-computer/) and [How to browse websites using a keyboard only](https://www.accessibility-developer-guide.com/knowledge/keyboard-only/browsing-websites/)
     - Oriol
     - Manu
-- Aria-expanded
+- [Marking elements expandable using aria-expanded](https://www.accessibility-developer-guide.com/examples/sensible-aria-usage/expanded/)
     - Maybe Graciela, Esther, maybe Thomas, maybe Julian
 
 Josh will create an issue for each page.
