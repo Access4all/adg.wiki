@@ -13,7 +13,7 @@
 * [Hackday 13](./Hackday-%2313), February 11, 2020
 * [Hackday 14](./Hackday-%2314), April 7, 2020
 * [Hackday 15](./Hackday-%2315), June 16, 2020
-* [Hackday 16](./Hackday-%2316-(22th-of-October-2020))
+* [Hackday 16](./Hackday-%2316-(22th-of-October-2020)), October 22th, 2020
 
 ## Testings
 * [Testing of release 1.0 in Dec 2018 and Jan 2019](https://github.com/Access4all/adg/wiki/Testing,-Release-1.0,-Dec-2018-and-Jan-2019)
