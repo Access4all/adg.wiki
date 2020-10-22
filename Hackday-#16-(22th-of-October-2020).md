@@ -54,7 +54,7 @@ Switzerland is on 12th position.
 - [Marking elements expandable using aria-expanded](https://www.accessibility-developer-guide.com/examples/sensible-aria-usage/expanded/) (5500)
 - [Homepage](https://www.accessibility-developer-guide.com/) (5100)
     - This indicates that people don’t come from the homepage then
-- [Hiding elements from screen readers using aria-hidden](Hiding elements from screen readers using aria-hidden) (2800)
+- [Hiding elements from screen readers using aria-hidden](https://www.accessibility-developer-guide.com/examples/sensible-aria-usage/hidden/) (2800)
 - [Tooltip widgets (or: screen tip, balloon)](https://www.accessibility-developer-guide.com/examples/widgets/tooltips/) (2800)
 
 ## Visitor behaviour
