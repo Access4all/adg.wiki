@@ -15,7 +15,7 @@ As asked on the previous Hackday, René sorted tickets for triaging in today's H
 
 As a group, we went through all tickets that were marked with the need to be discussed, and through all tickets from the stale list.
 
-Several tickets for closed with the reasoning given as the ticket comment, and a couple of tickets were reassigned to the available parties. Also, for some tickets where the state wasn't clear enough, we asked for clarification of the authors or the assigned person.
+Several tickets were closed with the reasoning given as ticket comment, and a couple of tickets were reassigned to the available parties. Also, for some tickets where the state wasn't clear enough, we asked for clarification of the authors or the assigned person.
 
 A few tickets seemed too big to be handled by individuals alone, so the project list was extended with a column **processing on a Hackday in Groups**.
 
