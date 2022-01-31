@@ -34,7 +34,7 @@ We will have to find out how to continue with the our powerful group that has ga
 * Josua: Love the spirit of having this group, of the working in that same spirit. People are still around, even though we could not meet in person. There won't be big solutions like Epiphany, keep it low-level.
 * Miro: A group would be helpful. With the ADG, if there is no attribution to those people that work on the ADG, it is not attractive. Josua: At least, add a page with those names of the persons that work on it. And maybe add a link to meet-up and say that the discussion goes on there.
 
-## Epiphany
+## Morning topic: Epiphany
 Josua presents Epiphany, slides can be found at https://slides.com/nothinginc/epiphany/. Nothing AG sees itself as a Venture Lab rather than an Agency (Nothing): Creating products. Creating ideas. Josua created epiphany and he shows it to the group.
 
 About Epiphany:
@@ -63,23 +63,29 @@ Dragan: Great idea, shares Josua's notions that it is frustrating to be asked la
 ## Afternoon topic: The quest for a truly accessible multi select
 
 * The ETH Zürich needs a reusable filterable multi select component
+
 ** Previous investigations have not yielded a top candidate so far
 ** The ETH would probably offer some funds to find a solution to this problem
 ** The question is: is this an opportunity for the ADG team to develop a solution?
+
 * We (re-) evaluated a few multi selects, incl. two overlooked candidates:
+
 ** https://developer.woocommerce.com/2017/08/08/selectwoo-an-accessible-replacement-for-select2/ → works okayish, but has some flaws (and probably relies on jQuery)
 ** https://gui-challenges.web.app/multi-select/dist/ → does not offer a filter mechanism
 ** Josua took the opportunity to explain live how to test such widgets: first with keyboard-only, and if that works, then with NVDA+Firefox
+
 * In accordance with Luis (who works for ETH), we see a short-term and a long-germ goal:
+
 ** We need a short-term solution which works "well enough"
-*** A reusable proof of concept would work for this (similar to the ones in ADG → Examples → Widgets)
-*** We could build upon a text input to filter either a <select multiple> or a list of checkboxes (<datalist> was mentioned, too, but its accessibility does not seem to be supported enough)
-*** It does not need to be a full-fledged solution, but it needs some advanced features like loading options using AJAX
-*** It also needs to be mobile-friendly: a good idea is to just offer a native <select multiple> there, as they have a really useful native GUI on mobile (in sharp contrast to the ones in desktop browsers)
-*** Luis hopes to have a solution like this in 2 months - but this is very "sporty"
-*** We need a long-term solution that is really good (and would replace the short-term solution)
-*** This could either be an existing library that we help to optimise its accessibility (taking into account the learnings from creating the proof of concept)
-*** Or it could be creating our own one (based on our proof of concept), although there's consensus that this means a lot of work (incl. maintenance)
+** A reusable proof of concept would work for this (similar to the ones in ADG → Examples → Widgets)
+** We could build upon a text input to filter either a <select multiple> or a list of checkboxes (<datalist> was mentioned, too, but its accessibility does not seem to be supported enough)
+** It does not need to be a full-fledged solution, but it needs some advanced features like loading options using AJAX
+** It also needs to be mobile-friendly: a good idea is to just offer a native <select multiple> there, as they have a really useful native GUI on mobile (in sharp contrast to the ones in desktop browsers)
+** Luis hopes to have a solution like this in 2 months - but this is very "sporty"
+** We need a long-term solution that is really good (and would replace the short-term solution)
+** This could either be an existing library that we help to optimise its accessibility (taking into account the learnings from creating the proof of concept)
+** Or it could be creating our own one (based on our proof of concept), although there's consensus that this means a lot of work (incl. maintenance)
+
 * In general, all attending members feel that it would be an interesting opportunity to try to tackle this situation together
 ** Everybody could bring their expertise into the mix: Josua delivers the basic idea and how it should probably be done, then developers implement it together iteratively (while Josua regularly tests the results)
 ** Even members who don't see a specific involvement can be very helpful in supporting the organisation of the tasks, meetings, etc.
