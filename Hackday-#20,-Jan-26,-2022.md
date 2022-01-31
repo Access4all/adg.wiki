@@ -15,12 +15,12 @@
 * Ramon Wenger, Iterativ
 
 ## Timetable
-09.15 Welcome and housekeeping
-09.30 Re-boot our mission: 
-10.15 Accessibility Developer Browser Extension "Epiphany": Presentation by Josua, Feedback by all of us
-12.00 Lunch break
-13.15 Accessible multi-selects: currently, there doesn't exist a fully satisfying solution. Should we do a pilot project together and create one?
-15.00 End
+* 09.15 Welcome and housekeeping
+* 09.30 Re-boot our mission: 
+* 10.15 Accessibility Developer Browser Extension "Epiphany": Presentation by Josua, Feedback by all of us
+* 12.00 Lunch break
+* 13.15 Accessible multi-selects: currently, there doesn't exist a fully satisfying solution. Should we do a pilot project together and create one?
+* 15.00 End
 
 ## Welcome and housekeeping
 
