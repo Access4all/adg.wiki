@@ -1,6 +1,6 @@
 ## Meetings
 
-There had been two hackdays between #18 and #21, but no meeting notes had been written. Meeting #21 was held in German as there were only German-speaking participants.
+There had been a hackday #19, but no meeting notes had been written back then. Today's Meeting #21 was held in German as there were only German-speaking participants.
 
 ## Attending
 
