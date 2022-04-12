@@ -39,7 +39,7 @@ Josua zeigt den "Quest for searchable multi select" (siehe Folien: https://slide
 
 https://assistivlabs.com/ bietet Screenreader-Testing direkt im Browser an (vergleichbar mit Browser-Testing mittels BrowserStack).
 
-Der ADG Community wurde ein Open Source Account gesponsert! Username: `a11y-dev-guide`, Passwort persönlich erfragen (z.B. bei Josua oder Manu). 
+Der ADG Community wurde ein Open Source Account gesponsert! Username: `a11y-dev-guide@protonmail.com`, Passwort persönlich erfragen (z.B. bei Josua oder Manu). 
 
 ## Next Hackday
 
