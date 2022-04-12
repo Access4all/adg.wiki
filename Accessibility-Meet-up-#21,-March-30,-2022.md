@@ -33,7 +33,13 @@ Die folgenden Ideen wurden als Vorschläge für weitere Treffen genannt:
 * Dark mode / High Contrast 
 
 ## Quest for searchable multi-select
-Josua zeigt (siehe Folien) den "Quest for searchable multi select". Am Ursprung stand zuerst eine Anfrage nach einem barrierefreien Datumswähler. Darauf folgend eine Anfrage nach einem barrierefreien Multiselect. Austausch mit diversen weiteren Accessibility-Expert:innen (auch Eric Eggert) > Feststellung, dass es kein fertiges Widget gibt für Multiselect. Entscheid, ein eigenes Multiselect zu bauen, mithilfe der ADG Community. 
+Josua zeigt den "Quest for searchable multi select" (siehe Folien: https://slides.com/nothinginc/quest-for-searchable-multi-select-combobox/). Am Ursprung stand zuerst eine Anfrage nach einem barrierefreien Datumswähler. Darauf folgend eine Anfrage nach einem barrierefreien Multiselect. Austausch mit diversen weiteren Accessibility-Expert:innen (auch Eric Eggert) > Feststellung, dass es kein fertiges Widget gibt für Multiselect. Entscheid, ein eigenes Multiselect zu bauen, mithilfe der ADG Community. 
+
+## AssistivLabs Sponsored Account
+
+https://assistivlabs.com/ bietet Screenreader-Testing direkt im Browser an (vergleichbar mit Browser-Testing mittels BrowserStack).
+
+Der ADG Community wurde ein Open Source Account gesponsert! Username: `a11y-dev-guide`, Passwort persönlich erfragen (z.B. bei Josua oder Manu). 
 
 ## Next Hackday
 
