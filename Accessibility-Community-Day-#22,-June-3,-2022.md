@@ -51,19 +51,19 @@ Miro hat systematisch Ausschreibungen untersucht. Ergebnis: Häufig ist Accessib
     * Allianz gründen als ersten Schritt oder ein Statement oder Manifest schreiben
     * Zielgruppen: 
         * Agenturen
-*** Weitere Dienstleister? 
-*** Können wir mit dem Manifest auch gezielt gewisse Entwickler:innen auszeichnen/zertifizieren? Denn so haben auch die Personen etwas davon. Zertifikate gibt es bereits seitens IAAP - nicht konkurrenzieren.
+        * Weitere Dienstleister? 
+        * Können wir mit dem Manifest auch gezielt gewisse Entwickler:innen auszeichnen/zertifizieren? Denn so haben auch die Personen etwas davon. Zertifikate gibt es bereits seitens IAAP - nicht konkurrenzieren.
 * Mehrkosten:
-** Miro: Keine Mehrkosten in einem Projekt, solange bereits gebildete Entwickler:innen auf einem Projekt arbeiten. Wenn man einen Junior nachzieht, dann entstehen natürlich agenturintern Mehrkosten (die man entweder intern trägt oder dem Kunden verrechnet).
-** Isabel: Design-Agenturen bauen häufig Dinge, die man weiterverrechnen können muss. 
-** Miro: Wir zeigen, wie man methodisch zu einem accessible Resultat kommt ohne Mehrkosten. Wenn man aber Aufträge rausgibt an Leute, die eben nicht nach dem Manifest arbeiten, dann generiert es eben genau Mehrkosten.
-** Andreas: Ganz ohne Mehrkosten geht’s nicht, wenn wir von umfangreichen Projekten redet. Vieles geht kostenneutral, solange die Entwickler:innen und Designer:innen viel Accessibility mitbringen, aber nicht alles.
-** Designer:innen: Wie bringt man sie auf Track? Viele sind etwas künstlerisch, es gibt für sie aber auch nur Einzel-Links, wo sie sich orientieren können. Ein Zertifikat für sie gibt es unseres Wissens nicht. Und häufig haben sie keinen Einblick in die eigentliche Umsetzung in die Programmierung. Form follows function. Ist wie mit einem Stuhl: Wenn man nicht drauf hocken kann, ist es kein Stuhl.
-** Design: Ansatz kann auch sein, Screenreader als weitere Plattform zu sehen, nebst der weiteren Devices (Mobile, Tablet, Desktop). Auch diese Plattform muss mit dem Design gut bedient werden.
+    * Miro: Keine Mehrkosten in einem Projekt, solange bereits gebildete Entwickler:innen auf einem Projekt arbeiten. Wenn man einen Junior nachzieht, dann entstehen natürlich agenturintern Mehrkosten (die man entweder intern trägt oder dem Kunden verrechnet).
+    * Isabel: Design-Agenturen bauen häufig Dinge, die man weiterverrechnen können muss. 
+    * Miro: Wir zeigen, wie man methodisch zu einem accessible Resultat kommt ohne Mehrkosten. Wenn man aber Aufträge rausgibt an Leute, die eben nicht nach dem Manifest arbeiten, dann generiert es eben genau Mehrkosten.
+    * Andreas: Ganz ohne Mehrkosten geht’s nicht, wenn wir von umfangreichen Projekten redet. Vieles geht kostenneutral, solange die Entwickler:innen und Designer:innen viel Accessibility mitbringen, aber nicht alles.
+    * Designer:innen: Wie bringt man sie auf Track? Viele sind etwas künstlerisch, es gibt für sie aber auch nur Einzel-Links, wo sie sich orientieren können. Ein Zertifikat für sie gibt es unseres Wissens nicht. Und häufig haben sie keinen Einblick in die eigentliche Umsetzung in die Programmierung. Form follows function. Ist wie mit einem Stuhl: Wenn man nicht drauf hocken kann, ist es kein Stuhl.
+    * Design: Ansatz kann auch sein, Screenreader als weitere Plattform zu sehen, nebst der weiteren Devices (Mobile, Tablet, Desktop). Auch diese Plattform muss mit dem Design gut bedient werden.
 * Kommunikationskonzept rund um dieses Manifest. Identifikation, Absichtserklärung und die mitmachenden Organisationen sollen das Manifest/Statement dann auch promoten. Kann durchaus dienen, um einen Lead zu generieren. Und das auch in der Beschaffungskonferenz einbringen.
 * Leistungspflicht > Wir müssen aufzeigen, wie man's machen kann, welche die richtigen Consultants sind.
-** Ausschreibungsunterstützende Agenturen finden, die Accessibility noch nicht auf dem Schirm haben! Denn es könnte gut sein, dass auch die ausschreibenden Stellen sich durch Agenturen haben beraten lassen und diese Accessibility nicht eingebracht haben.
-** Manuel: Ausschreibungsbegleitende Stellen sind sicher ein Anknüpfungspunkt. Und zweitens wird auch Simap neu überarbeitet, die Plattform, auf der die Ausschreibungen gemacht werden. Thomas wird versuchen, via Unic etwas mehr herauszufinden und Manuel via AWK (begleitende Agentur). 
+    * Ausschreibungsunterstützende Agenturen finden, die Accessibility noch nicht auf dem Schirm haben! Denn es könnte gut sein, dass auch die ausschreibenden Stellen sich durch Agenturen haben beraten lassen und diese Accessibility nicht eingebracht haben.
+    * Manuel: Ausschreibungsbegleitende Stellen sind sicher ein Anknüpfungspunkt. Und zweitens wird auch Simap neu überarbeitet, die Plattform, auf der die Ausschreibungen gemacht werden. Thomas wird versuchen, via Unic etwas mehr herauszufinden und Manuel via AWK (begleitende Agentur). 
 * Miro: BFH hat ein Procurement-Tool aufgebaut, das Ausschreibungen durchsucht. Man könnte da allenfalls anknüpfen. Könnte eine systematische Auswertung ermöglichen. Gäbe zusätzliche Anknüpfungspunkte.
 * Manuel: BBL Bundesamt für Bauten und Logistik: Ist eigtl. immer involviert, wenn der Bund ausschreibt. 
 * Manuel: Zudem auch Kontakt zu Inclusion-Handicap-Rechtsdienst. Manuel nimmt den Kontakt auf zu IH.
