@@ -23,14 +23,6 @@ Today's Meeting #22 was held in German as there were only German-speaking partic
     * Auch jeweils aufzeigen, dass Accessibility auch schrittweise geht, dass man nicht immer eine Zertifizierung anstreben muss.
 * Pflicht bei Behörden: Ist entsprechend auch eine Zertifizierung Pflicht? Nein, ist es nicht. Eine pragmatische Erfüllung der Vorgaben (anstelle einer vollständigen, umfassenden) reicht gleichzeitig nicht aus. Das Zertifikatslabel ist nicht Pflicht, aber das Level WCAG 2.1 AA ist Pflicht. Argumentation bleibt nicht ganz schlüssig; darin bewegen wir uns nun mal. 
 
-1. Einkaufen gehen
-    - Kartoffeln
-    - Zwiebeln
-2. Kochen
-	1. Schnippeln
-	2. Braten
-3. Genießen
-
 ### Ausschreibungen, Beschaffung
 
 Miro hat systematisch Ausschreibungen untersucht. Ergebnis: Häufig ist Accessibility gar kein Thema. 
@@ -38,17 +30,16 @@ Miro hat systematisch Ausschreibungen untersucht. Ergebnis: Häufig ist Accessib
 * Miro wird deshalb an der IT-Beschaffungskonferenz des Bundes ein Referat dazu halten. 
 * Kein gesetzliches Mittel zur Durchsetzbarkeit vorhanden, deshalb häufig gar nicht eingefordert. Es gibt kein Strafrecht dazu. 
 * Miros Vorschlag ist es, eine Art Manifest zu generieren, aus welchem u.a. auch folgt, welche "Organisationen für ein Schaffen von zusätzlichen Lösungen stehen". 
-
-** Wenn jmd. Accessibility haben möchte, weiss diese Person auch, wo sie's einholen kann. Man kann Accessibility dann auch als Best Practice verkaufen. 
-** Z.B. 20 Organisationen finden, die sich diesem Manifest verpflichten. Dazu einen Ratgeber, wie man sie zu einem Accessible Projekt führen kann. 
-** Man müsste eigentlich die Ausschreibungen, die keine Accessibility fordern, jeweils anfechten/einklagen. 
+    * Wenn jmd. Accessibility haben möchte, weiss diese Person auch, wo sie's einholen kann. Man kann Accessibility dann auch als Best Practice verkaufen. 
+    * Z.B. 20 Organisationen finden, die sich diesem Manifest verpflichten. Dazu einen Ratgeber, wie man sie zu einem Accessible Projekt führen kann. 
+    * Man müsste eigentlich die Ausschreibungen, die keine Accessibility fordern, jeweils anfechten/einklagen. 
 
 * Josua: Einzelpersonen können in der Schweiz nicht klagen. Übrigens auch in UK (gemäss Josuas Austausch mit Leonie Watson). 
 * Offene Frage: Wer kann überhaupt einklagen? Inclusion Handicap? 
 * Miro: Viele Ausschreibungen sind Copy-Paste, aber einen guten Master für Ausschreibungen gibt es offenbar nicht. Die Experten der IT-Beschaffungskonferenz sagen zwar, sie machen die meisten Ausschreibungen. Das stimmt aber nicht. Die meisten Ausschreibungen werden von Personen gemacht, die das zum ersten Mal tun.
 * Manu: Monitoring des Bundes (gemäss eCH0059): Was ist davon zu erwarten? 
-** Andreas: Wir haben hier nicht diese Kultur der Einklagbarkeit mit Bussenfolge. Deshalb wird wohl auch das Monitoring auf Selbstdeklaration setzen. Davon ist immerhin ein Bewusstmachen der Sache zu erwarten. 
-** Andreas: Es geht sicher in die richtige Richtung, es wird auch langsam konkreter. Ob die Akteure sich dann stark verpflichtet fühlen, ist jetzt nicht abzuschätzen.
+    * Andreas: Wir haben hier nicht diese Kultur der Einklagbarkeit mit Bussenfolge. Deshalb wird wohl auch das Monitoring auf Selbstdeklaration setzen. Davon ist immerhin ein Bewusstmachen der Sache zu erwarten. 
+    * Andreas: Es geht sicher in die richtige Richtung, es wird auch langsam konkreter. Ob die Akteure sich dann stark verpflichtet fühlen, ist jetzt nicht abzuschätzen.
 * Manuel: Beschaffungen verhindern, verändern (wie von Miro vorgeschlagen) scheint ein Weg zu sein, den man gehen könnte und der wohl weniger unangenehm wäre, als das spätere Einklagen, das auch nicht unserer Kultur entspricht. Andreas: Es ist viel konstruktiver, weil rechtzeitig und zu einem guten Zeitpunkt.
 * Andreas: Die Nennung der "Verhältnismässigkeit" in den Vorgaben macht das Thema auch etwas schwammig. 
 * Schwierige Situation auch, dass Accessibility auch als Verhinderer wahrgenommen wird. Bsp: SBB-Bahnhof soll barrierefrei umgebaut werden. Noch vorher merkt man dann: Ah, kostet zu viel, wir schliessen den Bhf. gleich ganz. > Negative Folge für viele, die dann Accessibility als Verhinderer wahrnehmen.
@@ -57,9 +48,9 @@ Miro hat systematisch Ausschreibungen untersucht. Ergebnis: Häufig ist Accessib
 * Markus, Andreas: Selbst wenn man nicht unbedingt verklagt wird… negative Medienpräsenz will man nämlich auch nicht. Ob im 10vor10 oder in der Tagesschau. Da möchte man nicht als Projektleiter:in an den Pranger gestellt werden. Reputationsschaden.
 * Wo ist der grösste, geeignetste Hebel? Beschaffung > guter Punkt, ist konstruktiv, wirkt unterstützend, man ist dann nicht verhindernd. Es gibt natürlich eine zeitliche Verzögerung. Es ist wohl sportlich, weil man innert 10 Tagen reagieren muss. Aber man könnte eine Beispiel-Anfechtung vorbereiten, damit man's dann "nur noch" auf den aktuellen Fall anpassen muss.
 * Vorschlag Miro:
-** Allianz gründen als ersten Schritt oder ein Statement oder Manifest schreiben
-** Zielgruppen: 
-*** Agenturen
+    * Allianz gründen als ersten Schritt oder ein Statement oder Manifest schreiben
+    * Zielgruppen: 
+        * Agenturen
 *** Weitere Dienstleister? 
 *** Können wir mit dem Manifest auch gezielt gewisse Entwickler:innen auszeichnen/zertifizieren? Denn so haben auch die Personen etwas davon. Zertifikate gibt es bereits seitens IAAP - nicht konkurrenzieren.
 * Mehrkosten:
