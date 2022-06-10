@@ -18,7 +18,7 @@
 * [Hackday 18](./Hackday-%2318,-June-28,-2021), June 28, 2021
 * [Hackday 20](./Hackday-%2320,-Jan-26,-2022), Januar 26, 2022
 * [Meet-up 21](./Accessibility-Meet-up-%2321,-March-30,-2022), March 30, 2022
-* [Community Day 22](.Accessibility-Community-Day-%2322,-June-3,-2022), June 3, 2022
+* [Community Day 22](./Accessibility-Community-Day-%2322,-June-3,-2022), June 3, 2022
 
 ## Testings
 * [Testing of release 1.0 in Dec 2018 and Jan 2019](https://github.com/Access4all/adg/wiki/Testing,-Release-1.0,-Dec-2018-and-Jan-2019)
