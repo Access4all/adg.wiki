@@ -19,8 +19,10 @@ Today's Meeting #22 was held in German as there were only German-speaking partic
 
 * Bei Zfa sind die Kund:innen quasi vorgefiltert: es kommen Kund:innen, die bereits von Accessibility wissen und deshalb bei Zfa anklopfen.
 * Öffentliche Hand muss Vorgaben einhalten > wie begleitet man solche Projekte? 
+
 ** Anders als privatwirtschaftliche Kund:innen, denen man aufzeigen möchte, warum sie sich darum kümmern sollen. 
 ** Auch jeweils aufzeigen, dass Accessibility auch schrittweise geht, dass man nicht immer eine Zertifizierung anstreben muss.
+
 * Pflicht bei Behörden: Ist entsprechend auch eine Zertifizierung Pflicht? Nein, ist es nicht. Eine pragmatische Erfüllung der Vorgaben (anstelle einer vollständigen, umfassenden) reicht gleichzeitig nicht aus. Das Zertifikatslabel ist nicht Pflicht, aber das Level WCAG 2.1 AA ist Pflicht. Argumentation bleibt nicht ganz schlüssig; darin bewegen wir uns nun mal. 
 
 ### Ausschreibungen, Beschaffung
@@ -30,9 +32,11 @@ Miro hat systematisch Ausschreibungen untersucht. Ergebnis: Häufig ist Accessib
 * Miro wird deshalb an der IT-Beschaffungskonferenz des Bundes ein Referat dazu halten. 
 * Kein gesetzliches Mittel zur Durchsetzbarkeit vorhanden, deshalb häufig gar nicht eingefordert. Es gibt kein Strafrecht dazu. 
 * Miros Vorschlag ist es, eine Art Manifest zu generieren, aus welchem u.a. auch folgt, welche "Organisationen für ein Schaffen von zusätzlichen Lösungen stehen". 
+
 ** Wenn jmd. Accessibility haben möchte, weiss diese Person auch, wo sie's einholen kann. Man kann Accessibility dann auch als Best Practice verkaufen. 
 ** Z.B. 20 Organisationen finden, die sich diesem Manifest verpflichten. Dazu einen Ratgeber, wie man sie zu einem Accessible Projekt führen kann. 
 ** Man müsste eigentlich die Ausschreibungen, die keine Accessibility fordern, jeweils anfechten/einklagen. 
+
 * Josua: Einzelpersonen können in der Schweiz nicht klagen. Übrigens auch in UK (gemäss Josuas Austausch mit Leonie Watson). 
 * Offene Frage: Wer kann überhaupt einklagen? Inclusion Handicap? 
 * Miro: Viele Ausschreibungen sind Copy-Paste, aber einen guten Master für Ausschreibungen gibt es offenbar nicht. Die Experten der IT-Beschaffungskonferenz sagen zwar, sie machen die meisten Ausschreibungen. Das stimmt aber nicht. Die meisten Ausschreibungen werden von Personen gemacht, die das zum ersten Mal tun.
