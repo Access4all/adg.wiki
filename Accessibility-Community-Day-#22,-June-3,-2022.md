@@ -19,9 +19,8 @@ Today's Meeting #22 was held in German as there were only German-speaking partic
 
 * Bei Zfa sind die Kund:innen quasi vorgefiltert: es kommen Kund:innen, die bereits von Accessibility wissen und deshalb bei Zfa anklopfen.
 * Öffentliche Hand muss Vorgaben einhalten > wie begleitet man solche Projekte? 
-
-  ** Anders als privatwirtschaftliche Kund:innen, denen man aufzeigen möchte, warum sie sich darum kümmern sollen. 
-  ** Auch jeweils aufzeigen, dass Accessibility auch schrittweise geht, dass man nicht immer eine Zertifizierung anstreben muss.
+** Anders als privatwirtschaftliche Kund:innen, denen man aufzeigen möchte, warum sie sich darum kümmern sollen. 
+** Auch jeweils aufzeigen, dass Accessibility auch schrittweise geht, dass man nicht immer eine Zertifizierung anstreben muss.
 
 * Pflicht bei Behörden: Ist entsprechend auch eine Zertifizierung Pflicht? Nein, ist es nicht. Eine pragmatische Erfüllung der Vorgaben (anstelle einer vollständigen, umfassenden) reicht gleichzeitig nicht aus. Das Zertifikatslabel ist nicht Pflicht, aber das Level WCAG 2.1 AA ist Pflicht. Argumentation bleibt nicht ganz schlüssig; darin bewegen wir uns nun mal. 
 
