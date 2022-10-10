@@ -55,7 +55,8 @@ Vorbemerkung von Philipp Keller: Zfa war in den letzten Monaten wenig dabei. Hat
 
 ### Nächste Schritte
 
-* Manu: In  Zukunft als Meet-up durchführen. Meet-up aufsetzen und Rechnung an Philipp, Credentials bei Zfa - Manu informiert sich und geht dann auf Philipp zu. Zfa trägt die Kosten. Wir nennen uns vorderhand **Accessibility Community**. 
+* Erfahrungen mit Meet-ups? Markus berichtet von seinen Erfahrungen. Schwierig mit Vorhersagen in Bezug auf Anzahl Teilnehmende. Ausserdem hohe Zahl an No-Shows (1/2 bis 2/3 der Angemeldeten). Man muss es nicht allein managen, kann aber. Für ca. 90 CHF/Jahr kann man zwei Meet-up Streams haben. Rund 400 Personen bekommen eine Info, wenn Markus ein neues Meet-up ankündigt. Miro ergänzt, dass es ganz viele Gruppen gibt, die wieder geschlossen werden, wenn niemand bereit ist, den (kleinen) Beitrag pro Jahr zu bezahlen. Deshalb ist es essenziell, die Finanzierungsfrage zu klären. Zfa trägt die Kosten; Manu ist ist weiterhin bereit, die Koordination zu übernehmen. 
+* Manu: In  Zukunft als Meet-up durchführen. Meet-up aufsetzen und Rechnung an Philipp, Credentials bei Zfa - Manu informiert sich und geht dann auf Philipp zu. Wir nennen uns vorderhand **Accessibility Community**. 
 * Miro: Eröffnet eine neue Gruppe in Github oder Gitlab. Damit nicht alles unter dem Namen von Zfa läuft. Gruppen auf Github können shared owned sein. 
 * Gabi: Findet, das Manifest muss einen guten Auftritt haben, visuell-frisch-klar und weniger Detailgrad. Josua: Man könnte auch eine gute Version haben, plakativ-frisch-klar. Und dann einen Schalter, so dass man eine mega-barrierebehaftete Version bekommt. Gabi macht einen Vorschlag für ein überarbeitetes visuelles Erscheinungsbild.
 * Gabi: Macht sich u.U. Gedanken für ein Naming der Gruppe.
@@ -65,7 +66,6 @@ Vorbemerkung von Philipp Keller: Zfa war in den letzten Monaten wenig dabei. Hat
 * Manu: Notizen schreiben
 * Josua: Kommt auf alle zu betr. Interviews
 * Manu macht Terminumfrage für Januar.
-
 
 ## Knowledge Sharing (Josua)
 
