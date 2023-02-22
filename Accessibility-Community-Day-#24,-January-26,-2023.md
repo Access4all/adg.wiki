@@ -28,10 +28,11 @@ Today's Meeting #24 was held in German as all participants speak German.
 
 ## Digital Inclusion Manifest (https://digital-inclusion.ch/) 
 
-* Gabi zeigt ihre Entwürfe zum Manifest. Viele andere Manifeste haben viele Zahlen, die sie plakativ zeigen. Einen kurzen, auffälligen Titel. Andere haben eine Art "Topic" genannt. Gestaltung häufig Weiss und Schwarz, sehr plakativ. Skizzen: Digital <> Inclusion, nicht immer einfach alle mitzunehmen. Spontane Reaktionen: 
+* Gabi zeigt ihre Entwürfe zum Manifest (Figma: https://www.figma.com/community/file/849101841383328266). Viele andere Manifeste haben viele Zahlen, die sie plakativ zeigen. Einen kurzen, auffälligen Titel. Andere haben eine Art "Topic" genannt. Gestaltung häufig Weiss und Schwarz, sehr plakativ. Skizzen: Digital <> Inclusion, nicht immer einfach alle mitzunehmen. Spontane Reaktionen: 
     * Die Labels helfen, sind sinnvoll. Z.B. um einzelne Behinderungsformen in Icons darzustellen. Ausserdem auch die Spitzmarken wie "Haltung", "Sprache", etc. Das alles hilft bei der Einordnung, evtl. auch den Firmen, die sich noch scheuen, das Manifest zu unterschreiben, aber in gewissen Bereich ganz sicher schon dabei sind.
+    * Icons: https://disabilitypositive.org/alternative-disability-icon/ und https://accessibleicon.org/ und https://www.figma.com/community/file/849101841383328266
     * Zum Icon: Nicole spricht den "Menschen" an, den man im Icon hat. Man könnte vielleicht auch den "Kopf" nehmen, denn einen Kopf haben alle, Mann/Frau, unabhängig von jeder Ethnie, man könnte den Kopf dann immer gestalten, z.B. langen Haaren, kurzen Haaren, etc. Wenn wir das Männli verwenden, machen wir halt, was alle machen. Gleichzeitig ist das Icon auch ein "der Mensch steht im Zentrum". Geprägt ja eigentlich von Leonardo da Vinci. Kopf ist auch eine Option, denn man kann ja Attribute ergänzen. Wenn man nur den Kopf sieht, hat man u.U. auch den Bias, dass sich unterhalb des Kopfs ein "normaler" Körper befindet. 
-* Miro hat den Text in einem Google-Doc erstellt, alle können hier direkt Feedback geben. Im untersten Kapitel kann man im Bearbeitungsmodus gleich bearbeiten und kommentieren. Die Feedbacks vom letzten Mal sind noch nicht eingearbeitet.
+* Miro hat den Text in einem Google-Doc (https://docs.google.com/document/d/1O9imGsR0W6fyGbrPPJanvOcCqyRC5RyzdAvh-_ZrIpY/edit) erstellt, alle können hier direkt Feedback geben. Im untersten Kapitel kann man im Bearbeitungsmodus gleich bearbeiten und kommentieren. Die Feedbacks vom letzten Mal sind noch nicht eingearbeitet.
 
 ### Promotion des Manifests
 
@@ -65,12 +66,15 @@ Today's Meeting #24 was held in German as all participants speak German.
     * Themensammlung online aufgleisen (OneNote)
 * Gabi: 
     * Macht sich u.U. Gedanken für ein Naming der Gruppe
-    * Weiter so, die anderen kommentieren bei Figma.
-* Katja: Einfachere Sprache im Manifest
+    * Weiter so, die anderen kommentieren bei Figma (https://www.figma.com/community/file/849101841383328266).
+* Katja: 
+    * Einfachere Sprache im Manifest
 * Miro: 
     * Für die Promotion des Manifests beginnt Miro ein Dokument, in dem alle eintragen können, in welchen Kanäle jede:r von uns mit Input zum Manifest aktiv werden könnten. Man kann auch sein eigenes Netzwerk angehen. Ob man bloggt, Linkedin-Artikel schreibt, etc. > Abwarten, später!
-* Miro und Philipp: "Intentions" im Manifest
-* Josua: meldet sich, wenn wir sein Angebot promoten dürfen
+* Miro und Philipp: 
+    * "Intentions" im Manifest
+* Josua: 
+    * meldet sich, wenn wir sein Angebot promoten dürfen
 
 ## Next Community Day
 
