@@ -3,14 +3,14 @@
 Today's Meeting #25 was held in German as all participants speak German.
 
 
-##Excused
+### Excused
 * Esther Brunner, Zeix
 * Gabriele Fackler
 * Katja Guarise
 * Nicole Stallone, Zugang für alle
 
 
-## Attending
+### Attending
 * Christoph Dubach
 * Donato Rotunno, Liip
 * Gianfranco Giudice, UBS
