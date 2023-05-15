@@ -59,7 +59,7 @@ Philipp: Die "implizite" Persona, die gemeint ist, ist ja sowieso eine Agentur.
     * Silvia Garbari (als Blick über den Tellerrand hinaus)
     * David Mzee
     * Jemand, der was zum EAA erzählen kann
-    * Manu macht eine Xoyondo-Umfrage, wo alle ihre Ideen hinschreiben
+    * Manu macht eine [Xoyondo-Umfrage](https://xoyondo.com/mb/6DfjNiJTFM30v0K), wo alle ihre Ideen hinschreiben
 * Location:
     * Liip in Fribourg, Platz für max. 30 - 40 Personen (jeweils Mittwoch)
     * Dept in Zürich, Platz für 50-80 Personen
